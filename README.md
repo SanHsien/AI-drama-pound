@@ -225,3 +225,7 @@ $HOME/.agents/skills/ai-short-drama-screenwriter/SKILL.md
 ## 授權
 
 本專案採用 [MIT License](LICENSE)，fork 自 [`POUND0423/AI-drama-pound`](https://github.com/POUND0423/AI-drama-pound)。來源與 attribution 見 [`NOTICE.md`](NOTICE.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
