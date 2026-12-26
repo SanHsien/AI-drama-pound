@@ -5,7 +5,7 @@
 - Remediation: `b3069d0` 關 R-01；R-02～R-05 已修；R-09～R-13 於 2026-11-20 修（`dd3ed81`、`4723aac`、`7f3d256`），R-14 只記錄。不回貢
 - Upstream reviewed through: `d3724f77466e93ee71778a73498b183eb1dca7bb`
 - Upstream watermarks: PR / issue `reviewed_pr_through` / `reviewed_issue_through` = **0**
-- Primary environment: Windows 11、PowerShell、Python 3.14（本機）、CI Ubuntu 3.9–3.14、Windows 3.14
+- Primary environment: Windows 11、PowerShell、Python 3.14（本機）、CI Windows 3.9 與 3.14
 - Status: 維護骨架可用；產品 `skill-src/` 未改寫；fork 可修的 R-01～R-05 已修；不回貢
 
 ## 結論

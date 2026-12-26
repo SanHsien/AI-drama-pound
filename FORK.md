@@ -23,7 +23,7 @@
 | `NOTICE.md` / `FORK.md` | 來源、授權與同步說明 |
 | `tools/dev_check.ps1` | Windows 本機一鍵 gate |
 | `tools/validate_skills.py` | 產品 skill frontmatter 驗證（Windows 可跑） |
-| `.github/workflows/ci.yml` | Ubuntu 3.9–3.14 + Windows Python 3.14：pytest / ruff / skill 驗證 / 連結 |
+| `.github/workflows/ci.yml` | Windows Python 3.9 與 3.14：pytest / ruff / skill 驗證 / 連結 |
 | `.github/workflows/upstream-check.yml` | 每週對 `upstream/main` 做未審查 commit 檢查 |
 | `docs/DECISIONS.md`、`docs/UPSTREAM.md`、`docs/DEVELOPMENT.md` | fork 維護文件 |
 | `REVIEW.md` | 風險快照，不是每個一般 bug 的流水帳 |

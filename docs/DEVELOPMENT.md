@@ -51,7 +51,7 @@ gate 驗的是規格、語法與維護腳本，不會呼叫模型去寫劇本。
 4. `python tools/validate_skills.py`
 5. `python tools/check_links.py`
 
-CI 在 Ubuntu 跑 3.9–3.14，並加一個 Windows Python 3.14 job 跑同一套 gate。推 `main` 前先跑本機 gate。
+CI 只在 Windows 跑，用最低版 3.9 與最新版 3.14 各跑一次同一套 gate。推 `main` 前先跑本機 gate。
 
 ## 工具設定
 
